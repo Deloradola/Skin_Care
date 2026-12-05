@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "385740147508",
+    "project_id": "daily-skin-care-91d46",
+    "storage_bucket": "daily-skin-care-91d46.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:385740147508:android:9d66fdbada4ce6230df361",
+        "android_client_info": {
+          "package_name": "com.example.skin_care"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyACHQ2M91DbZ5SoNy3rPE_BwqrdSv8lTSo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
